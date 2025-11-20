@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/nausheensiddiqui/Downloads/FlutterApp-Centa--master/lib/flavor_config/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

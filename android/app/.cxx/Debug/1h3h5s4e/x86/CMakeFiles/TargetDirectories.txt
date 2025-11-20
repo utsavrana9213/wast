@@ -1,0 +1,2 @@
+/Users/ajaykumar/Desktop/Worsplace/centavizer/android/app/.cxx/Debug/1h3h5s4e/x86/CMakeFiles/edit_cache.dir
+/Users/ajaykumar/Desktop/Worsplace/centavizer/android/app/.cxx/Debug/1h3h5s4e/x86/CMakeFiles/rebuild_cache.dir

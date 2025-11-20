@@ -1,0 +1,2 @@
+/Users/ajaykumar/Desktop/Worsplace/centavizers/android/app/.cxx/RelWithDebInfo/3v3g2w40/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/ajaykumar/Desktop/Worsplace/centavizers/android/app/.cxx/RelWithDebInfo/3v3g2w40/armeabi-v7a/CMakeFiles/rebuild_cache.dir

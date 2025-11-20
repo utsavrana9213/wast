@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "410517362547",
+    "project_id": "centavizer-448d8",
+    "storage_bucket": "centavizer-448d8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410517362547:android:a7ac3dd9148f66e1091706",
+        "android_client_info": {
+          "package_name": "com.centavizers"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "410517362547-onm211ra7r73v3tuhr1nr68m9rqa827s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.centavizers",
+            "certificate_hash": "1c553ec06b13237c2e88a3bae3cde460ee7b8a7c"
+          }
+        },
+        {
+          "client_id": "410517362547-chi1f7fn4pg8dj9r5rv7ilpluc238nut.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAamnhhwBBqxJGbi50eGEGI509ttU2QKts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "410517362547-chi1f7fn4pg8dj9r5rv7ilpluc238nut.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "410517362547-h7j35vkh3asit03tvckg2i9qevth3dea.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.centavizers",
+                "app_store_id": "6743423856"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
